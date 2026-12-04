@@ -3311,3 +3311,19 @@
 2026-12-04 09:48:53,DNI_SOUTH,Південний міст (Дніпро),Дніпро,🟡 Повільний рух (Live),33 км/год,Google Maps API,https://maps.google.com
 2026-12-04 09:48:53,ZP_PREOBR,Мости Преображенського,Запоріжжя,🟡 Повільний рух (Live),22 км/год,Google Maps API,https://maps.google.com
 2026-12-04 09:48:53,ZP_NEW,Нові мости (Запоріжжя),Запоріжжя,🟡 Повільний рух (Live),27 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,KYI_SOUTH,Південний міст,Київ,🔴 Критично / Затор (Live),11 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,KYI_DARN,Дарницький міст,Київ,🟢 Вільно (Live),74 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,KYI_PATON,Міст Патона,Київ,🟡 Повільний рух (Live),20 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,KYI_METRO,Міст Метро,Київ,🔴 Критично / Затор (Live),19 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,KYI_NORTH,Північний міст,Київ,⛔ Закрито / Обʼїзд (Math Detector),0 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,KYI_GAVAN,Гаванський міст,Київ,🟢 Вільно (Live),39 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,KYI_HPP,Київська ГЕС,Вишгород,🟢 Вільно (Live),36 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,KANIV_HPP,Канівська ГЕС,Черкаська обл.,🟡 Повільний рух (Live),34 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,CHK,Черкаський міст,Черкаси,🟡 Повільний рух (Live),24 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,KREM,Крюківський міст / ГЕС,Кременчук,🟡 Повільний рух (Live),24 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,KAM_HPP,Камʼянська ГЕС,Дніпропетровська обл.,🟢 Вільно (Live),41 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,DNI_AMUR,Амурський міст,Дніпро,🟡 Повільний рух (Live),25 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,DNI_CENTR,Центральний міст,Дніпро,🟡 Повільний рух (Live),29 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,DNI_SOUTH,Південний міст (Дніпро),Дніпро,🟢 Вільно (Live),35 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,ZP_PREOBR,Мости Преображенського,Запоріжжя,🟡 Повільний рух (Live),24 км/год,Google Maps API,https://maps.google.com
+2026-12-04 19:47:17,ZP_NEW,Нові мости (Запоріжжя),Запоріжжя,🟡 Повільний рух (Live),33 км/год,Google Maps API,https://maps.google.com
